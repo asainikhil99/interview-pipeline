@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/interview-pipeline/static/css/main.1525deb9.css",
+    "main.js": "/interview-pipeline/static/js/main.9cf02750.js",
+    "index.html": "/interview-pipeline/index.html",
+    "main.1525deb9.css.map": "/interview-pipeline/static/css/main.1525deb9.css.map",
+    "main.9cf02750.js.map": "/interview-pipeline/static/js/main.9cf02750.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1525deb9.css",
+    "static/js/main.9cf02750.js"
+  ]
+}
