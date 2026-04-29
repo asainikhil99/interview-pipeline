@@ -1,0 +1,62 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0e0e0f;
+  --surface: #18181b;
+  --surface2: #1f1f23;
+  --border: #2e2e33;
+  --border2: #3a3a42;
+  --text: #e8e8ea;
+  --text2: #9090a0;
+  --text3: #5a5a6a;
+  --green: #3dd68c;
+  --green-bg: #0d2d1e;
+  --blue: #5ba4f5;
+  --blue-bg: #0d1e35;
+  --amber: #f5a623;
+  --amber-bg: #2d1e0a;
+  --red: #f56565;
+  --red-bg: #2d0e0e;
+  --purple: #a78bfa;
+  --purple-bg: #1a1030;
+  --mono: 'IBM Plex Mono', monospace;
+  --sans: 'IBM Plex Sans', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  min-height: 100vh;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+button {
+  font-family: var(--mono);
+  cursor: pointer;
+}
+
+input, select, textarea {
+  font-family: var(--mono);
+  font-size: 13px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 6px;
+  padding: 8px 12px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--border2);
+}
+
+select option {
+  background: var(--surface2);
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }

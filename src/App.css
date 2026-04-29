@@ -1,0 +1,52 @@
+.app { min-height: 100vh; display: flex; flex-direction: column; }
+
+.header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 24px; height: 52px;
+  background: var(--surface); border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 50;
+  gap: 16px;
+}
+
+.header-left { display: flex; align-items: center; gap: 16px; }
+
+.header-logo {
+  font-family: var(--mono); font-size: 15px; font-weight: 500; color: var(--text);
+  letter-spacing: -0.02em;
+}
+.header-dot { color: var(--green); }
+
+.header-meta { font-family: var(--mono); font-size: 11px; color: var(--text3); }
+
+.header-nav { display: flex; align-items: center; gap: 4px; }
+
+.nav-btn {
+  background: transparent; border: 1px solid transparent; color: var(--text2);
+  font-size: 12px; padding: 5px 12px; border-radius: 5px;
+  transition: all 0.12s;
+}
+.nav-btn:hover { background: var(--surface2); color: var(--text); border-color: var(--border); }
+.nav-btn.active { background: var(--surface2); color: var(--text); border-color: var(--border2); }
+.nav-btn.icon-btn { font-size: 15px; padding: 4px 10px; }
+
+.main { flex: 1; padding: 24px; max-width: 1400px; width: 100%; margin: 0 auto; }
+
+.status-bar {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: 6px; padding: 10px 16px; margin-bottom: 20px;
+  font-family: var(--mono); font-size: 12px; color: var(--text2);
+}
+.status-bar.error { border-color: var(--red); color: var(--red); background: var(--red-bg); }
+
+.inline-btn { background: none; border: none; color: var(--blue); text-decoration: underline; font-size: 12px; font-family: var(--mono); cursor: pointer; }
+
+.toast {
+  position: fixed; bottom: 24px; right: 24px;
+  background: var(--surface2); border: 1px solid var(--green);
+  color: var(--green); font-family: var(--mono); font-size: 12px;
+  padding: 10px 18px; border-radius: 6px; z-index: 999;
+  animation: fadeIn 0.2s ease;
+}
+.toast.error { border-color: var(--red); color: var(--red); }
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
